@@ -1,1 +1,0 @@
-print("beni a gever")
